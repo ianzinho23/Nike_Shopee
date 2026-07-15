@@ -11,7 +11,7 @@
 body {
     font-family: 'Inter';
     font-size: 18px;
-    background-color: #141414;
+    background-color: #ffffff;
 }
 
 .container {
@@ -24,15 +24,14 @@ body {
 .logo a {
     font-family: 'Calistoga';
     font-size: 36px;
-    color: #FFF;
+    color: #000000;
     text-decoration: none;
 }
 
 .logo span {
-    color: #FE6A0F;
+    color: #000000;
 }
 
-/*HEADER*/
 
 header .container {
     display: flex;
@@ -53,13 +52,12 @@ header nav .leftside {
     flex: 1;
 }
 
-
 header nav li {
     margin: 0 30px;
 }
 
 header nav li a {
-    color: #fff;
+    color: #000000;
     text-decoration: none;
 }
 
@@ -69,16 +67,17 @@ header nav li a:hover {
 
 header nav .button {
     display: inline-block;
-    border: 1px solid #fff;
+    border: 1px solid #000000;
     padding: 15px 30px;
     border-radius: 5px;
-    color: #fff;
+    color: #000000;
     text-decoration: none;
 }
 
 header nav .button:hover {
     background-color: #999;
     border-color: #999;
+    transition: 0.3s;
 }
 
 header .menu {
@@ -98,65 +97,64 @@ header .menu-icon {
 
 header .menu-icon div {
     height: 6px;
-    background-color: #fff;
+    background-color: #030303;
 }
 
 
-
-/*HERO*/
-.hero .container {
+.nike_shopee .container {
     display: flex;
 }
 
-.hero .container div {
+.nike_shopee .container div {
     flex: 1;
 }
 
 
-.hero .leftside {
+.nike_shopee .leftside {
     padding-bottom: 150px;
 }
 
-.hero .rightside {
+.nike_shopee .rightside {
     text-align: center;
 }
 
-.hero .rightside img {
+.nike_shopee .rightside img {
     width: auto;
     height: 600px;
 }
 
-.hero h1 {
+.nike_shopee h1 {
     font-family: 'Calistoga';
     font-size: 70px;
     line-height: 74px;
     margin-top: 50px;
-    color: #fff;
+    color: #000000;
 }
 
-.hero p {
+.nike_shopee p {
     font-family: 'Inter';
     font-size: 20px;
     line-height: 26px;
     margin: 40px 0;
-    color: #fff;
+    color: #000000;
 }
 
-.hero .button {
+.nike_shopee .button {
     display: inline-block;
-    background-color: #FE6A0F;
+    background-color: #00000000;
     font-weight: 500;
-    color: #FFf;
+    color: #000000;
+    border: 1px solid #000000;
     padding: 15px 80px;
     border-radius: 5px;
     text-decoration: none;
 }
 
-.hero .button:hover {
+.nike_shopee .button:hover {
     opacity: 0.8;
+    background: rgb(44, 44, 44);
 }
 
-/*Search*/
 .search {
     background-color: #1F1F1F;
     padding: 80px 0;
@@ -206,7 +204,6 @@ header .menu-icon div {
 }
 
 
-/*Products*/
 
 .product-grid {
     display: grid;
@@ -227,22 +224,9 @@ header .menu-icon div {
     opacity: 0.8;
 }
 
-.product-item .warning {
-    position: absolute;
-    top: 30px;
-    left: 30px;
-    background-color: #FE6A0F;
-    font-size: 16px;
-    font-weight: 500;
-    color: #FFF;
-    padding: 10px 20px;
-    border-radius: 4px;
-}
-
-
 .product-item .photo {
     text-align: center;
-    background-color: #2B2B2B;
+    background-color: #f3f3f3;
     padding-top: 30px;
 }
 
@@ -251,14 +235,15 @@ header .menu-icon div {
 }
 
 .product-item .info {
-    background-color: #201f1f;
+    background-color: #f3f3f3;
     padding: 60px 30px 30px 30px;
     margin-top: -50px;
+    text-align: center;
 }
 
 
 .product-item .product-category {
-    color: #fff;
+    color: #000000;
     font-size: 18px;
     font-weight: 500;
 }
@@ -266,17 +251,16 @@ header .menu-icon div {
 .product-item .product-name {
     font-family: 'Calistoga';
     font-size: 32px;
-    color: #fff;
+    color: #000000;
     margin: 10px 0;
 }
 
 .product-item .product-price {
     font-size: 32px;
     font-weight: bold;
-    color: #FE6A0F;
+    color: #0f27fe;
 }
 
-/*FOOTER*/
 
 footer {
     background-color: #1F1F1F;
@@ -307,65 +291,3 @@ footer .copyrights p:hover {
     text-decoration: underline;
 }
 
-/*Media Queries*/
-@media (max-width: 820px) {
-
-    header nav {
-        display: none;
-    }
-
-    header .menu {
-        display: flex;
-    }
-
-    .hero .container {
-        flex-direction: column;
-    }
-
-    .hero .leftside {
-        text-align: center;
-        padding-bottom: 30px;
-    }
-
-    .hero .rightside {
-        padding-bottom: 50px;
-    }
-
-    .hero .rightside img {
-        height: 300px;
-    }
-
-    .hero h1 {
-        font-size: 44px;
-        line-height: 50px;
-    }
-
-    .search {
-        padding-bottom: 30px;
-    }
-
-    .search .title {
-        text-align: center;
-    }
-
-    .search-sides {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .product-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    footer .container {
-        flex-direction: column;
-        gap: 25px;
-    }
-}
-
-
-@media (max-width: 500px) {
-    .product-grid {
-        grid-template-columns: 1fr;
-    }
-}
